@@ -16,8 +16,6 @@ Customer churn is one of the most critical business challenges faced by telecom 
 
 The project follows a complete machine learning workflow, including data preprocessing, exploratory data analysis (EDA), statistical feature selection, model comparison, hyperparameter tuning, and final model selection.
 
-
-
 ---
 
 # 📂 Dataset
