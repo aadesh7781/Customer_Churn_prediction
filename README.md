@@ -5,7 +5,6 @@
 **An End-to-End Machine Learning Project for Predicting Telecom Customer Churn**
 
 Data Cleaning • Exploratory Data Analysis • Feature Engineering • Model Comparison • Hyperparameter Tuning • Model Deployment
-
 </p>
 
 -
